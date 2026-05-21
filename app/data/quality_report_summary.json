@@ -1,0 +1,95 @@
+{
+  "total_rows_in_source": 18736,
+  "rows_loaded": 15419,
+  "rows_excluded": 3,
+  "summary": {
+    "CRITICAL": 3,
+    "WARNING": 5
+  },
+  "business_flags": {
+    "confirmed_personal_expenses": 3,
+    "personal_expense_candidates": 1411,
+    "confirmed_duplicates": 2,
+    "confirmed_unresolved_amounts": 2,
+    "confirmed_blank_pipeline_rows": 1,
+    "flagged_transactions": 5
+  },
+  "issue_type_counts": {
+    "NON_NUMERIC_VALUE": 2,
+    "BLANK_PIPELINE_ROW": 1,
+    "PERSONAL_EXPENSE_INDICATOR": 3,
+    "CONFIRMED_DUPLICATE": 2
+  },
+  "severity_counts": {
+    "CRITICAL": 3,
+    "WARNING": 5
+  },
+  "first_20_critical_issues": [
+    {
+      "txn_id": "TXN-052",
+      "field": "amount_raw",
+      "issue_type": "NON_NUMERIC_VALUE",
+      "severity": "CRITICAL",
+      "raw_value": "TBD",
+      "action_taken": "EXCLUDED — amount unresolvable without source invoice"
+    },
+    {
+      "txn_id": "TXN-048",
+      "field": "amount_raw",
+      "issue_type": "NON_NUMERIC_VALUE",
+      "severity": "CRITICAL",
+      "raw_value": "N/A",
+      "action_taken": "EXCLUDED — missing amount requires source invoice"
+    },
+    {
+      "txn_id": "TXN-664",
+      "field": "row",
+      "issue_type": "BLANK_PIPELINE_ROW",
+      "severity": "CRITICAL",
+      "raw_value": "mostly blank row",
+      "action_taken": "EXCLUDED — blank pipeline row cannot be migrated"
+    }
+  ],
+  "first_20_warning_issues": [
+    {
+      "txn_id": "TXN-612",
+      "field": "description",
+      "issue_type": "PERSONAL_EXPENSE_INDICATOR",
+      "severity": "WARNING",
+      "raw_value": "Personal Netflix subscription - accidentally on corporate card",
+      "action_taken": "FLAGGED — confirmed personal expense for finance review"
+    },
+    {
+      "txn_id": "TXN-5750",
+      "field": "description",
+      "issue_type": "PERSONAL_EXPENSE_INDICATOR",
+      "severity": "WARNING",
+      "raw_value": "Personal Netflix subscription - accidentally on corporate card",
+      "action_taken": "FLAGGED — confirmed personal expense for finance review"
+    },
+    {
+      "txn_id": "TXN-6118",
+      "field": "description",
+      "issue_type": "PERSONAL_EXPENSE_INDICATOR",
+      "severity": "WARNING",
+      "raw_value": "Personal Netflix subscription - accidentally on corporate card",
+      "action_taken": "FLAGGED — confirmed personal expense for finance review"
+    },
+    {
+      "txn_id": "TXN-825",
+      "field": "duplicate",
+      "issue_type": "CONFIRMED_DUPLICATE",
+      "severity": "WARNING",
+      "raw_value": "Salesforce Service Cloud annual - 80 agent seats",
+      "action_taken": "FLAGGED — duplicate of TXN-228"
+    },
+    {
+      "txn_id": "TXN-4274",
+      "field": "duplicate",
+      "issue_type": "CONFIRMED_DUPLICATE",
+      "severity": "WARNING",
+      "raw_value": "Salesforce Service Cloud annual - 80 agent seats",
+      "action_taken": "FLAGGED — duplicate of TXN-228"
+    }
+  ]
+}

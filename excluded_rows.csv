@@ -1,0 +1,4 @@
+txn_id,submission_date,txn_date,amount_raw,currency_raw,vendor_raw,description,department,cost_center,submitted_by,receipt_attached,notes,_missing_count,_exclude_reason,_confirmed_blocker
+TXN-052,2026-09-26 00:00:00,2026-09-26 00:00:00,TBD,,TCS,LinkedIn Learning team plan - 75 user annual,IT,CC001,Meghna Shah,Yes,,2,Unresolvable amount: TBD.,True
+TXN-048,2024-05-29 00:00:00,2024-05-29 00:00:00,,SGD,,Annual platform license - vendor details in attached PO,IT,CC001,Mohit Bansal,Yes,,3,Unresolvable amount: N/A or missing amount.,True
+TXN-664,,,,,,,,,,,,11,Completely blank pipeline row.,True
